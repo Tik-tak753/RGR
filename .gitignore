@@ -1,0 +1,108 @@
+# Only project sources, shared settings, licensing notices and the launch guide belong at the root.
+/*
+!/.gitignore
+!/README.md
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/ThirdPartyNotices/
+
+# Unity cache, builds, editor preferences and local delivery materials
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Report/
+/Backups/
+/Evidence/
+/DEMO_GUIDE.md
+/ASSET_SOURCES.md
+/DEVELOPMENT_PROGRESS.md
+/.vs/
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+*.csproj
+*.sln
+*.user
+*.pidb
+*.pdb
+*.mdb
+*.log
+*.tmp
+*.bak
+*.apk
+*.aab
+*.unitypackage
+*.keystore
+*.pfx
+*.p12
+.env
+.env.*
+**/~$*
+
+# Unused template and sample assets in this checkout (including their Unity metadata).
+/Assets/PrototypeAssets/Play chime.wav
+/Assets/PrototypeAssets/Play chime.wav.meta
+/Assets/Readme.asset
+/Assets/Readme.asset.meta
+/Assets/Samples/XR Interaction Toolkit/3.5.1/XR Device Simulator/UI/Mouse/MouseMoveAround.png
+/Assets/Samples/XR Interaction Toolkit/3.5.1/XR Device Simulator/UI/Mouse/MouseMoveAround.png.meta
+/Assets/Scenes/SampleScene.unity
+/Assets/Scenes/SampleScene.unity.meta
+/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl
+/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph
+/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph
+/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph
+/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph
+/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta
+/Assets/TextMesh Pro/Shaders/TMPro.cginc
+/Assets/TextMesh Pro/Shaders/TMPro.cginc.meta
+/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta
+/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta
+/Assets/TextMesh Pro/Sprites/EmojiOne.json
+/Assets/TextMesh Pro/Sprites/EmojiOne.json.meta
+/Assets/TutorialInfo/
+/Assets/TutorialInfo.meta
+/Assets/XR/ControllerRay.mat
+/Assets/XR/ControllerRay.mat.meta
+/Assets/XR/Settings 1/
+/Assets/XR/Settings 1.meta
+/Assets/XRI/Settings/XRInteractionEditorSettings.asset
+/Assets/XRI/Settings/XRInteractionEditorSettings.asset.meta
